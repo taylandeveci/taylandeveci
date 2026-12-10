@@ -44,20 +44,6 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/expo/expo-original.svg" alt="Expo" width="48" height="48"/>
 </p>
 
-<br/>
-
-## Featured Projects
-
-<!--
-Aşağıya kendi projelerini ekleyebilirsin. Örnek format:
-
-### [Proje Adı](https://github.com/taylandeveci/proje-adi)
-Kısa açıklama — kullanılan teknolojiler, projenin amacı.
--->
-
-> Buraya öne çıkan 2-3 projeni ekleyebilirsin, işverenler README'de en çok bu bölüme bakıyor.
-
-<br/>
 
 ## GitHub Stats
 
